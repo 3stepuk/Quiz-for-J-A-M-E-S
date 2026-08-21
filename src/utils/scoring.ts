@@ -88,18 +88,18 @@ export function calculateQuestionScore({
 
 export function getRankTitle(accuracyPercent: number, totalQuestions: number, mode?: string): string {
   if (mode === 'speed_round') {
-    if (totalQuestions >= 20 && accuracyPercent >= 90) return '⚡ 90s Supersonic Legend';
-    if (totalQuestions >= 15 && accuracyPercent >= 80) return '🏎️ Fast-Forward Beat Master';
-    if (totalQuestions >= 10 && accuracyPercent >= 70) return '🎧 Blitz Disk Jockey';
-    if (totalQuestions >= 8) return '📻 Quick-Dial Radio Caller';
-    return '📼 Rewind Apprentice';
+    if (totalQuestions >= 20 && accuracyPercent >= 90) return '⚡ 2000s Supersonic Mosh Legend';
+    if (totalQuestions >= 15 && accuracyPercent >= 80) return '🏎️ Fast-Forward Riff Master';
+    if (totalQuestions >= 10 && accuracyPercent >= 70) return '🎧 Blitz Warped Tour Veteran';
+    if (totalQuestions >= 8) return '📻 Myspace Audio Streamer';
+    return '📼 Emo Tape Apprentice';
   }
 
-  if (accuracyPercent === 100 && totalQuestions >= 10) return '👑 Britpop & 90s Music Royalty';
-  if (accuracyPercent >= 90) return '🎸 Knebworth \'96 Headline Act';
-  if (accuracyPercent >= 80) return '💿 Top of the Pops Regular';
-  if (accuracyPercent >= 70) return '🍺 Camden Good Mixer VIP';
-  if (accuracyPercent >= 60) return '📰 Dedicated NME Subscriber';
-  if (accuracyPercent >= 50) return '🪩 Indie Disco Regular';
-  return '📻 Casual 90s Radio Listener';
+  if (accuracyPercent === 100 && totalQuestions >= 10) return '👑 Savior of the Broken, Beaten & Damned';
+  if (accuracyPercent >= 90) return '🖤 Black Parade Headliner';
+  if (accuracyPercent >= 80) return '🚀 Wembley Stadium Space Rocker';
+  if (accuracyPercent >= 70) return '💣 Jesus of Suburbia Icon';
+  if (accuracyPercent >= 60) return '💔 Warped Tour Mainstage Regular';
+  if (accuracyPercent >= 50) return '🎸 Myspace Top 8 Legend';
+  return '🎧 Casual 2000s Rock Fan';
 }

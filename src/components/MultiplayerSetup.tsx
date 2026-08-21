@@ -14,20 +14,20 @@ interface MultiplayerSetupProps {
 }
 
 const AVATAR_OPTIONS = [
-  { id: 'liam', label: 'Parka & Bucket Hat', emoji: '🕶️', style: 'border-black bg-[#FFE600]' },
-  { id: 'damon', label: 'Fred Perry Polo', emoji: '👕', style: 'border-black bg-[#00D2FF]' },
-  { id: 'jarvis', label: 'Velvet Blazer & Glasses', emoji: '👓', style: 'border-black bg-[#4ADE80]' },
-  { id: 'shirley', label: 'Garbage Rock Icon', emoji: '👩‍🎤', style: 'border-black bg-[#FF4B4B]' },
-  { id: 'geri', label: 'Union Jack Mini Dress', emoji: '🇬🇧', style: 'border-black bg-[#FF8A00]' },
-  { id: 'brett', label: 'Glam Cheekbones', emoji: '🎙️', style: 'border-black bg-[#A855F7]' },
-  { id: 'keith', label: 'Firestarter Mohawk', emoji: '⚡', style: 'border-black bg-[#FACC15]' },
-  { id: 'ashcroft', label: 'Hoxton Strider', emoji: '🚶‍♂️', style: 'border-black bg-[#2DD4BF]' },
+  { id: 'gerard', label: 'Black Parade Gerard', emoji: '🖤', style: 'border-black bg-[#FF4B4B]' },
+  { id: 'bellamy', label: 'Fuzz Space Bellamy', emoji: '🚀', style: 'border-black bg-[#00D2FF]' },
+  { id: 'billie', label: 'Heart Grenade Billie', emoji: '💣', style: 'border-black bg-[#10B981]' },
+  { id: 'hayley', label: 'Riot Flame Hayley', emoji: '👩‍🎤', style: 'border-black bg-[#FFE600]' },
+  { id: 'pete', label: 'Myspace King Pete', emoji: '🧢', style: 'border-black bg-[#A855F7]' },
+  { id: 'frank', label: 'Guitars Frank Iero', emoji: '🎙️', style: 'border-black bg-[#EC4899]' },
+  { id: 'jimmy', label: 'Bleed American Jim', emoji: '🎵', style: 'border-black bg-[#FACC15]' },
+  { id: 'warped', label: 'Warped Pit Veteran', emoji: '⚡', style: 'border-black bg-[#2DD4BF]' },
 ];
 
 export const MultiplayerSetup: React.FC<MultiplayerSetupProps> = ({ onStartMultiplayer }) => {
   const [players, setPlayers] = useState<Array<{ id: string; name: string; avatar: string }>>([
-    { id: 'p1', name: 'Player 1 (Wife)', avatar: 'shirley' },
-    { id: 'p2', name: 'Player 2 (Challenger)', avatar: 'liam' },
+    { id: 'p1', name: 'Player 1 (Wife)', avatar: 'hayley' },
+    { id: 'p2', name: 'Player 2 (Challenger)', avatar: 'gerard' },
   ]);
   const [selectedCategory, setSelectedCategory] = useState<QuizCategory>('all');
   const [questionsPerPlayer, setQuestionsPerPlayer] = useState(5);
@@ -103,7 +103,7 @@ export const MultiplayerSetup: React.FC<MultiplayerSetupProps> = ({ onStartMulti
           The <span className="underline decoration-[#FFE600] decoration-wavy decoration-2">Battle of the Living Room</span>
         </h1>
         <p className="text-black/80 font-bold text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-          Sit together around the screen or phone. Take turns answering 90s music questions, build streaks, and crown the ultimate Britpop champion!
+          Sit together around the screen or phone. Take turns answering Muse, Green Day, MCR, and Emo questions, build streaks, and crown the ultimate rock champion!
         </p>
       </div>
 

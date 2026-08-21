@@ -3,37 +3,37 @@ import { getRankTitle } from './scoring';
 
 export { getRankTitle };
 
-const HIGH_SCORES_KEY = 'britpop_quiz_high_scores_v2';
-const QUIZ_HISTORY_KEY = 'britpop_quiz_history_v2';
-const BOOKMARKED_FACTS_KEY = 'britpop_quiz_bookmarks_v2';
-const GENRE_PROGRESS_KEY = 'britpop_quiz_genre_progress_v2';
+const HIGH_SCORES_KEY = 'noughties_emo_quiz_high_scores_v1';
+const QUIZ_HISTORY_KEY = 'noughties_emo_quiz_history_v1';
+const BOOKMARKED_FACTS_KEY = 'noughties_emo_quiz_bookmarks_v1';
+const GENRE_PROGRESS_KEY = 'noughties_emo_quiz_genre_progress_v1';
 
 const INITIAL_LEADERBOARD: HighScoreEntry[] = [
   {
     id: 'lead_1',
-    playerName: 'Liam G. (Burnage)',
-    avatar: '🕶️',
+    playerName: 'Gerard W. (Belleville)',
+    avatar: '🖤',
     score: 4850,
     accuracy: 100,
     totalQuestions: 20,
     highestStreak: 20,
-    date: '1996-08-10',
+    date: '2006-10-23',
     mode: 'solo',
-    category: 'Britpop Royalty',
-    rankTitle: '👑 Britpop & 90s Music Royalty',
+    category: 'My Chemical Romance Vault',
+    rankTitle: '👑 Savior of the Broken, Beaten & Damned',
   },
   {
     id: 'lead_2',
-    playerName: 'Jarvis C. (Sheffield)',
-    avatar: '👓',
+    playerName: 'Matt B. (Teignmouth)',
+    avatar: '🚀',
     score: 4320,
     accuracy: 95,
     totalQuestions: 20,
     highestStreak: 16,
-    date: '1995-07-22',
+    date: '2007-06-16',
     mode: 'solo',
-    category: 'Albums & Cult Lore',
-    rankTitle: '🎸 Knebworth \'96 Headline Act',
+    category: 'Muse Mastery & Space Rock',
+    rankTitle: '🚀 Wembley Stadium Space Rocker',
   },
   {
     id: 'lead_3',
@@ -44,36 +44,36 @@ const INITIAL_LEADERBOARD: HighScoreEntry[] = [
     totalQuestions: 24,
     highestStreak: 14,
     answersPerMinute: 28,
-    date: '1998-04-15',
+    date: '2004-09-21',
     mode: 'speed_round',
     category: 'Speed Round Blitz',
-    rankTitle: '⚡ 90s Supersonic Legend',
+    rankTitle: '⚡ 2000s Supersonic Mosh Legend',
   },
   {
     id: 'lead_4',
-    playerName: 'Brooklyn Boombox 🎤',
-    avatar: '🧢',
+    playerName: 'Billie J. (Rodeo)',
+    avatar: '💣',
     score: 3600,
     accuracy: 90,
     totalQuestions: 15,
     highestStreak: 12,
-    date: '1994-09-13',
+    date: '2004-09-21',
     mode: 'genre_spotlight',
-    category: '90s Hip-Hop Hits',
-    rankTitle: '💿 Top of the Pops Regular',
+    category: 'Green Day & Punk Opera',
+    rankTitle: '💣 Jesus of Suburbia Icon',
   },
   {
     id: 'lead_5',
-    playerName: 'Seattle Flannel 🎸',
-    avatar: '🧥',
+    playerName: 'Hayley W. (Franklin)',
+    avatar: '👩‍🎤',
     score: 3250,
     accuracy: 85,
     totalQuestions: 15,
     highestStreak: 9,
-    date: '1993-11-18',
+    date: '2007-06-12',
     mode: 'genre_spotlight',
-    category: 'Grunge & Alternative',
-    rankTitle: '🍺 Camden Good Mixer VIP',
+    category: 'Noughties Emo Classics',
+    rankTitle: '💔 Warped Tour Mainstage Regular',
   },
 ];
 

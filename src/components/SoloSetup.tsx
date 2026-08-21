@@ -32,13 +32,13 @@ export const SoloSetup: React.FC<SoloSetupProps> = ({ onStartQuiz }) => {
   const [format, setFormat] = useState<SoloFormat>('quick');
   const [isTimed, setIsTimed] = useState(false);
   const [playerName, setPlayerName] = useState(() => {
-    return localStorage.getItem('britpop_player_name') || 'Britpop Queen';
+    return localStorage.getItem('noughties_player_name') || 'Black Parade Fan 🖤';
   });
 
   const handleStart = (e: React.FormEvent) => {
     e.preventDefault();
     soundEffects.playClick();
-    localStorage.setItem('britpop_player_name', playerName.trim() || 'Player 1');
+    localStorage.setItem('noughties_player_name', playerName.trim() || 'Player 1');
     onStartQuiz({
       category: selectedCategory,
       difficulty,
@@ -58,10 +58,10 @@ export const SoloSetup: React.FC<SoloSetupProps> = ({ onStartQuiz }) => {
         </div>
 
         <h1 className="text-2xl sm:text-4xl font-black text-black tracking-tight mb-3">
-          How Well Do You Know <span className="underline decoration-[#FF4B4B] decoration-wavy decoration-2">90s & Britpop</span>?
+          How Well Do You Know <span className="underline decoration-[#FF4B4B] decoration-wavy decoration-2">Muse, Green Day & Emo</span>?
         </h1>
         <p className="text-black/80 font-bold text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-          Test your memory on Oasis vs Blur chart battles, iconic lyrics, Knebworth lore, grunge legends, rave anthems, and B-side classics.
+          Test your knowledge across Muse space-rock riffs, Green Day rock operas, My Chemical Romance lore, Myspace emo anthems, and Warped Tour post-hardcore.
         </p>
 
         {/* Player Name Input */}

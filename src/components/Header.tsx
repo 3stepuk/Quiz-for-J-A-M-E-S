@@ -63,13 +63,13 @@ export const Header: React.FC<HeaderProps> = ({
           <div>
             <div className="flex items-center gap-2">
               <span className="font-black text-lg sm:text-xl tracking-tight text-black">
-                90s & Britpop Quiz
+                Noughties Emo & Rock Quiz
               </span>
               <span className="text-[10px] uppercase font-black tracking-wider px-2 py-0.5 rounded-full bg-[#FF4B4B] text-white border-2 border-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
-                1990 - 1999
+                2000 - 2009
               </span>
             </div>
-            <p className="text-xs text-black/80 font-bold">The Ultimate Cool Britannia & 90s Music Trivia</p>
+            <p className="text-xs text-black/80 font-bold">Muse • Green Day • My Chemical Romance • Noughties Emo</p>
           </div>
         </div>
 

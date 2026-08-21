@@ -8,8 +8,8 @@ export const BADGE_DEFINITIONS: Omit<Badge, 'unlockedAt'>[] = [
   {
     id: 'first_gig',
     title: 'First Gig',
-    subtitle: 'Stepped onto the stage',
-    description: 'Completed your very first 90s music quiz.',
+    subtitle: 'Stepped into the mosh pit',
+    description: 'Completed your very first 2000s Emo & Alt-Rock quiz.',
     icon: '🎟️',
     category: 'special',
     rarity: 'bronze',
@@ -17,19 +17,41 @@ export const BADGE_DEFINITIONS: Omit<Badge, 'unlockedAt'>[] = [
     maxProgress: 1,
   },
   {
-    id: 'britpop_legend',
-    title: 'Britpop Legend',
-    subtitle: 'King of Cool Britannia',
-    description: 'Scored 90%+ accuracy in Britpop Royalty with at least 10 questions.',
-    icon: '👑',
+    id: 'black_parade_leader',
+    title: 'Black Parade Leader',
+    subtitle: 'Savior of the broken & damned',
+    description: 'Scored 90%+ accuracy in My Chemical Romance Vault with at least 8 questions.',
+    icon: '🖤',
     category: 'accuracy',
     rarity: 'gold',
-    hint: 'Score 90%+ in Britpop Royalty (10+ Qs).',
+    hint: 'Score 90%+ in My Chemical Romance (8+ Qs).',
+    maxProgress: 100,
+  },
+  {
+    id: 'space_rock_god',
+    title: 'Space Rock Master',
+    subtitle: 'Matt Bellamy Fuzz Prodigy',
+    description: 'Scored 90%+ accuracy in Muse Mastery with at least 8 questions.',
+    icon: '🚀',
+    category: 'accuracy',
+    rarity: 'gold',
+    hint: 'Score 90%+ in Muse Mastery (8+ Qs).',
+    maxProgress: 100,
+  },
+  {
+    id: 'jesus_of_suburbia',
+    title: 'Jesus of Suburbia',
+    subtitle: 'Ruler of Jingletown',
+    description: 'Scored 90%+ accuracy in Green Day Chronicles with at least 8 questions.',
+    icon: '💣',
+    category: 'accuracy',
+    rarity: 'gold',
+    hint: 'Score 90%+ in Green Day Chronicles (8+ Qs).',
     maxProgress: 100,
   },
   {
     id: 'speed_demon',
-    title: 'Speed Demon',
+    title: 'Speed Blitz Demon',
     subtitle: 'Supersonic reaction time',
     description: 'Scored 2,500+ points in Speed Round Blitz or exceeded 20 Answers/Min.',
     icon: '⚡',
@@ -41,7 +63,7 @@ export const BADGE_DEFINITIONS: Omit<Badge, 'unlockedAt'>[] = [
   {
     id: 'flawless_master',
     title: 'Flawless Master',
-    subtitle: 'Total 90s perfection',
+    subtitle: 'Pure 2000s rock perfection',
     description: 'Achieved a perfect 100% accuracy score in any quiz with at least 5 questions.',
     icon: '💎',
     category: 'accuracy',
@@ -65,7 +87,7 @@ export const BADGE_DEFINITIONS: Omit<Badge, 'unlockedAt'>[] = [
     title: 'Streak Titan',
     subtitle: 'Godlike memory',
     description: 'Hit an epic 20x consecutive correct answer streak in a single round.',
-    icon: '🚀',
+    icon: '🎸',
     category: 'streak',
     rarity: 'diamond',
     hint: 'Reach a massive 20-question streak.',
@@ -73,7 +95,7 @@ export const BADGE_DEFINITIONS: Omit<Badge, 'unlockedAt'>[] = [
   },
   {
     id: 'time_traveler',
-    title: '90s Time Traveler',
+    title: 'Noughties Time Traveler',
     subtitle: 'Master of all dimensions',
     description: 'Played all 4 core modes: Solo Master, Speed Blitz, Genre Spotlight, and Daily Quest.',
     icon: '📼',
@@ -84,10 +106,10 @@ export const BADGE_DEFINITIONS: Omit<Badge, 'unlockedAt'>[] = [
   },
   {
     id: 'genre_explorer',
-    title: 'Genre Explorer',
+    title: 'Emo & Rock Connoisseur',
     subtitle: 'Eclectic taste',
-    description: 'Played quizzes across 3 or more distinct 90s categories or spotlight genres.',
-    icon: '🎸',
+    description: 'Played quizzes across 3 or more distinct rock spotlights (Muse, Green Day, MCR, Emo).',
+    icon: '🎧',
     category: 'modes',
     rarity: 'silver',
     hint: 'Explore 3 different genres or spotlights.',
@@ -97,7 +119,7 @@ export const BADGE_DEFINITIONS: Omit<Badge, 'unlockedAt'>[] = [
     id: 'daily_devotee',
     title: 'Daily Devotee',
     subtitle: 'Routine of champions',
-    description: 'Completed 3 Daily 90s Quests or maintained a 3-day daily streak.',
+    description: 'Completed 3 Daily Quests or maintained a 3-day daily streak.',
     icon: '📅',
     category: 'special',
     rarity: 'gold',
@@ -118,7 +140,7 @@ export const BADGE_DEFINITIONS: Omit<Badge, 'unlockedAt'>[] = [
   {
     id: 'vault_keeper',
     title: 'Vault Keeper',
-    subtitle: 'Custodian of 90s Lore',
+    subtitle: 'Custodian of Rock Lore',
     description: 'Saved 3 or more trivia factoids to your personal Lore Vault.',
     icon: '📚',
     category: 'lore',
@@ -149,25 +171,14 @@ export const BADGE_DEFINITIONS: Omit<Badge, 'unlockedAt'>[] = [
     maxProgress: 1,
   },
   {
-    id: 'hiphop_master',
-    title: 'Boombox Master',
-    subtitle: 'Golden era aficionado',
-    description: 'Achieved 85%+ in 90s Hip-Hop Classics or earned 3 stars in Hip-Hop Spotlight.',
-    icon: '📻',
+    id: 'emo_superfan',
+    title: 'Myspace Emo Royalty',
+    subtitle: 'Rawr xD Era Champion',
+    description: 'Achieved 85%+ in Noughties Emo Anthems or earned 3 stars in Emo Spotlight.',
+    icon: '💔',
     category: 'accuracy',
     rarity: 'gold',
-    hint: 'Earn 3 stars or 85%+ in Hip-Hop.',
-    maxProgress: 100,
-  },
-  {
-    id: 'grunge_god',
-    title: 'Seattle Grunge God',
-    subtitle: 'Smells like triumph',
-    description: 'Achieved 85%+ in Grunge & Alternative or earned 3 stars in Alternative Spotlight.',
-    icon: '🌲',
-    category: 'accuracy',
-    rarity: 'gold',
-    hint: 'Earn 3 stars or 85%+ in Grunge/Alternative.',
+    hint: 'Earn 3 stars or 85%+ in Emo Anthems.',
     maxProgress: 100,
   },
 ];
@@ -217,11 +228,25 @@ export function getAllBadgesWithStatus(): Badge[] {
       case 'first_gig':
         progress = isUnlocked || history.length > 0 ? 1 : 0;
         break;
-      case 'britpop_legend': {
-        const bestBritpopAcc = history
-          .filter((h) => (h.category.toLowerCase().includes('britpop') || h.category.toLowerCase().includes('royalty')) && h.totalQuestions >= 10)
+      case 'black_parade_leader': {
+        const bestMcrAcc = history
+          .filter((h) => (h.category.toLowerCase().includes('chemical') || h.category.toLowerCase().includes('parade') || h.category === 'mcr_black_parade') && h.totalQuestions >= 8)
           .reduce((max, h) => Math.max(max, h.accuracy), 0);
-        progress = isUnlocked ? 100 : bestBritpopAcc;
+        progress = isUnlocked ? 100 : bestMcrAcc;
+        break;
+      }
+      case 'space_rock_god': {
+        const bestMuseAcc = history
+          .filter((h) => (h.category.toLowerCase().includes('muse') || h.category === 'muse_mastery') && h.totalQuestions >= 8)
+          .reduce((max, h) => Math.max(max, h.accuracy), 0);
+        progress = isUnlocked ? 100 : bestMuseAcc;
+        break;
+      }
+      case 'jesus_of_suburbia': {
+        const bestGdAcc = history
+          .filter((h) => (h.category.toLowerCase().includes('green day') || h.category === 'greenday_chronicles') && h.totalQuestions >= 8)
+          .reduce((max, h) => Math.max(max, h.accuracy), 0);
+        progress = isUnlocked ? 100 : bestGdAcc;
         break;
       }
       case 'speed_demon': {
@@ -270,20 +295,12 @@ export function getAllBadgesWithStatus(): Badge[] {
         progress = isUnlocked || marathonDone ? 1 : 0;
         break;
       }
-      case 'hiphop_master': {
-        const hipHopStar = (genreProgress['hiphop_classics']?.stars || 0) >= 3;
-        const bestHipHopAcc = history
-          .filter((h) => h.category.toLowerCase().includes('hip-hop') || h.category.toLowerCase().includes('hiphop'))
+      case 'emo_superfan': {
+        const emoStar = (genreProgress['noughties_emo_anthems']?.stars || 0) >= 3;
+        const bestEmoAcc = history
+          .filter((h) => h.category.toLowerCase().includes('emo') || h.category === 'noughties_emo_anthems')
           .reduce((max, h) => Math.max(max, h.accuracy), 0);
-        progress = isUnlocked || hipHopStar ? 100 : bestHipHopAcc;
-        break;
-      }
-      case 'grunge_god': {
-        const grungeStar = (genreProgress['grunge_alternative']?.stars || 0) >= 3;
-        const bestGrungeAcc = history
-          .filter((h) => h.category.toLowerCase().includes('grunge') || h.category.toLowerCase().includes('alternative'))
-          .reduce((max, h) => Math.max(max, h.accuracy), 0);
-        progress = isUnlocked || grungeStar ? 100 : bestGrungeAcc;
+        progress = isUnlocked || emoStar ? 100 : bestEmoAcc;
         break;
       }
       default:
@@ -331,14 +348,32 @@ export function checkAndUnlockBadges(latestResult?: QuizResult): {
   // 1. First Gig
   checkAndGrant('first_gig', allHistory.length > 0);
 
-  // 2. Britpop Legend
-  const britpopMaster = allHistory.some(
+  // 2. Black Parade Leader
+  const mcrMaster = allHistory.some(
     (h) =>
-      (h.category.toLowerCase().includes('britpop') || h.category.toLowerCase().includes('royalty')) &&
-      h.totalQuestions >= 10 &&
+      (h.category.toLowerCase().includes('chemical') || h.category.toLowerCase().includes('parade') || h.category === 'mcr_black_parade') &&
+      h.totalQuestions >= 8 &&
       h.accuracy >= 90
   );
-  checkAndGrant('britpop_legend', britpopMaster);
+  checkAndGrant('black_parade_leader', mcrMaster);
+
+  // 2b. Space Rock Master (Muse)
+  const museMaster = allHistory.some(
+    (h) =>
+      (h.category.toLowerCase().includes('muse') || h.category === 'muse_mastery') &&
+      h.totalQuestions >= 8 &&
+      h.accuracy >= 90
+  );
+  checkAndGrant('space_rock_god', museMaster);
+
+  // 2c. Jesus of Suburbia (Green Day)
+  const gdMaster = allHistory.some(
+    (h) =>
+      (h.category.toLowerCase().includes('green day') || h.category === 'greenday_chronicles') &&
+      h.totalQuestions >= 8 &&
+      h.accuracy >= 90
+  );
+  checkAndGrant('jesus_of_suburbia', gdMaster);
 
   // 3. Speed Demon
   const speedDemon = allHistory.some(
@@ -356,7 +391,7 @@ export function checkAndUnlockBadges(latestResult?: QuizResult): {
   // 6. Streak Titan (20x)
   checkAndGrant('streak_titan', highestStreak >= 20);
 
-  // 7. 90s Time Traveler (All 4 modes)
+  // 7. Noughties Time Traveler (All 4 modes)
   const hasSolo = distinctModes.has('solo');
   const hasSpeed = distinctModes.has('speed_round');
   const hasGenre = distinctModes.has('genre_spotlight');
@@ -385,25 +420,15 @@ export function checkAndUnlockBadges(latestResult?: QuizResult): {
   );
   checkAndGrant('marathon_finisher', marathonDone);
 
-  // 14. Boombox Master
-  const hipHopDone =
-    (genreProgress['hiphop_classics']?.stars || 0) >= 3 ||
+  // 14. Emo Superfan
+  const emoDone =
+    (genreProgress['noughties_emo_anthems']?.stars || 0) >= 3 ||
     allHistory.some(
       (h) =>
-        (h.category.toLowerCase().includes('hip-hop') || h.category.toLowerCase().includes('hiphop')) &&
+        (h.category.toLowerCase().includes('emo') || h.category === 'noughties_emo_anthems') &&
         h.accuracy >= 85
     );
-  checkAndGrant('hiphop_master', hipHopDone);
-
-  // 15. Seattle Grunge God
-  const grungeDone =
-    (genreProgress['grunge_alternative']?.stars || 0) >= 3 ||
-    allHistory.some(
-      (h) =>
-        (h.category.toLowerCase().includes('grunge') || h.category.toLowerCase().includes('alternative')) &&
-        h.accuracy >= 85
-    );
-  checkAndGrant('grunge_god', grungeDone);
+  checkAndGrant('emo_superfan', emoDone);
 
   if (newlyUnlockedIds.length > 0) {
     saveUnlockedMap(unlocked);

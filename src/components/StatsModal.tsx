@@ -868,10 +868,10 @@ export const StatsModal: React.FC<StatsModalProps> = ({
                     </div>
                     <div>
                       <h3 className="font-black text-base sm:text-lg text-white">
-                        90s Badge Vault & Achievements
+                        Rock & Emo Badge Vault
                       </h3>
                       <p className="text-xs text-white/90 font-bold">
-                        Unlock legendary titles across high accuracy, blitz speeds, streaks, and game modes!
+                        Unlock badges across Muse mastery, Green Day operas, MCR Black Parade, streaks, and speed blitz!
                       </p>
                     </div>
                   </div>

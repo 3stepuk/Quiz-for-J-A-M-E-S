@@ -43,9 +43,9 @@ export const ResultsSummary: React.FC<ResultsSummaryProps> = ({
   const [copied, setCopied] = useState(false);
   const [showReview, setShowReview] = useState(false);
   const [playerName, setPlayerName] = useState<string>(() => {
-    return localStorage.getItem('britpop_player_name') || '90s Britpop Fan';
+    return localStorage.getItem('noughties_player_name') || 'Rock & Emo Fan 🖤';
   });
-  const [selectedAvatar, setSelectedAvatar] = useState<string>('🕶️');
+  const [selectedAvatar, setSelectedAvatar] = useState<string>('🖤');
   const [isScoreSaved, setIsScoreSaved] = useState(false);
   const [leaderboardRank, setLeaderboardRank] = useState<number | null>(null);
   const [newlyUnlockedBadges, setNewlyUnlockedBadges] = useState<Badge[]>([]);
@@ -101,8 +101,8 @@ export const ResultsSummary: React.FC<ResultsSummaryProps> = ({
     if (isScoreSaved) return;
 
     soundEffects.playStreakBonus();
-    const finalName = playerName.trim() || '90s Fan';
-    localStorage.setItem('britpop_player_name', finalName);
+    const finalName = playerName.trim() || 'Rock & Emo Fan';
+    localStorage.setItem('noughties_player_name', finalName);
 
     const entry: HighScoreEntry = {
       playerName: finalName,
@@ -126,7 +126,7 @@ export const ResultsSummary: React.FC<ResultsSummaryProps> = ({
 
   const handleShare = () => {
     soundEffects.playClick();
-    const text = `I just scored ${result.score.toLocaleString()} points (${result.accuracy}%) on the 90s Music & Britpop Quiz and earned the title: "${result.rankTitle}"! 🎸🇬🇧`;
+    const text = `I just scored ${result.score.toLocaleString()} points (${result.accuracy}%) on the Noughties Emo & Rock Quiz and earned the title: "${result.rankTitle}"! 🖤⚡`;
     if (navigator.clipboard) {
       navigator.clipboard.writeText(text);
       setCopied(true);
@@ -156,9 +156,9 @@ export const ResultsSummary: React.FC<ResultsSummaryProps> = ({
           {result.mode === 'speed_round'
             ? '⚡ Speed Round Finished!'
             : result.mode === 'genre_spotlight'
-            ? '🎸 Genre Spotlight Completed!'
+            ? '🎸 Spotlight Completed!'
             : result.mode === 'daily_challenge'
-            ? '📅 Daily 90s Quest Completed!'
+            ? '📅 Daily Rock Quest Completed!'
             : 'Quiz Completed!'}
         </div>
 
@@ -168,7 +168,7 @@ export const ResultsSummary: React.FC<ResultsSummaryProps> = ({
               🏆 <span className="underline decoration-[#FF4B4B] decoration-wavy decoration-2">{sortedPlayers[0]?.name}</span> Wins the Battle!
             </span>
           ) : (
-            'Top of the Pops Scorecard'
+            'Rock & Emo Scorecard'
           )}
         </h1>
 
@@ -197,14 +197,14 @@ export const ResultsSummary: React.FC<ResultsSummaryProps> = ({
                     #{idx + 1}
                   </span>
                   <span className="text-2xl">
-                    {player.avatar === 'liam' && '🕶️'}
-                    {player.avatar === 'damon' && '👕'}
-                    {player.avatar === 'jarvis' && '👓'}
-                    {player.avatar === 'shirley' && '👩‍🎤'}
-                    {player.avatar === 'geri' && '🇬🇧'}
-                    {player.avatar === 'brett' && '🎙️'}
-                    {player.avatar === 'keith' && '⚡'}
-                    {player.avatar === 'ashcroft' && '🚶‍♂️'}
+                    {player.avatar === 'gerard' && '🖤'}
+                    {player.avatar === 'bellamy' && '🚀'}
+                    {player.avatar === 'billie' && '💣'}
+                    {player.avatar === 'hayley' && '👩‍🎤'}
+                    {player.avatar === 'pete' && '🧢'}
+                    {player.avatar === 'frank' && '🎙️'}
+                    {player.avatar === 'jimmy' && '🎵'}
+                    {player.avatar === 'warped' && '⚡'}
                   </span>
                   <div className="text-left">
                     <span className="font-black text-black text-sm">{player.name}</span>
@@ -262,7 +262,7 @@ export const ResultsSummary: React.FC<ResultsSummaryProps> = ({
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-black uppercase text-black flex items-center gap-1.5">
                     <Trophy className="w-4 h-4 text-black" />
-                    Register on 90s Leaderboard
+                    Register on Rock & Emo Leaderboard
                   </span>
                   <span className="text-[11px] font-bold text-black/80">Claim your rank</span>
                 </div>
@@ -270,7 +270,7 @@ export const ResultsSummary: React.FC<ResultsSummaryProps> = ({
                 <div className="flex items-center gap-2">
                   {/* Avatar Picker */}
                   <div className="flex items-center gap-1 bg-white p-1 rounded-xl border-2 border-black shadow-neo-sm">
-                    {['🕶️', '🎤', '👓', '👩‍🎤', '🎸'].map((em) => (
+                    {['🖤', '🚀', '💣', '👩‍🎤', '⚡'].map((em) => (
                       <button
                         key={em}
                         type="button"
@@ -315,7 +315,7 @@ export const ResultsSummary: React.FC<ResultsSummaryProps> = ({
                       Score Saved to Leaderboard!
                     </span>
                     <span className="text-[11px] font-bold text-black/85">
-                      {selectedAvatar} {playerName} • Ranked #{leaderboardRank || 1} on the 90s leaderboard
+                      {selectedAvatar} {playerName} • Ranked #{leaderboardRank || 1} on the global leaderboard
                     </span>
                   </div>
                 </div>

@@ -49,11 +49,15 @@ async function startServer() {
         });
       }
 
-      const prompt = `You are an absolute 90s music and Britpop trivia mastermind and music journalist.
-Generate ${count} high-quality, authentic, engaging multiple-choice trivia questions about: "${topic || '90s Britpop and 90s Alternative/Pop Music'}".
+      const prompt = `You are an absolute 2000s Rock, Noughties Emo, Muse, Green Day, and My Chemical Romance trivia mastermind and music journalist.
+Generate ${count} high-quality, authentic, engaging multiple-choice trivia questions about: "${topic || 'Muse, Green Day, My Chemical Romance, and 2000s Noughties Emo'}".
 Difficulty level: ${difficulty} (e.g. easy, medium, expert / true fan).
 
-Topics should include rich details about Britpop (Oasis, Blur, Pulp, Suede, Supergrass, Elastica, The Verve, Sleeper, Ocean Colour Scene, Cast, Ash, Manic Street Preachers, Radiohead, etc.) and general 90s music (Grunge, Nirvana, TLC, Spice Girls, Daft Punk, Fatboy Slim, Massive Attack, The Prodigy, Alanis Morissette, Beck, Garbage, etc.), iconic lyrics, chart battles (like Blur vs Oasis in August 1995), legendary producers, festival moments (Glastonbury, Knebworth '96), album release years, and music video lore.
+Topics should include rich details about:
+- Muse (Showbiz, Origin of Symmetry, Absolution, Black Holes and Revelations, The Resistance, Matt Bellamy, Chris Wolstenholme, Dominic Howard, guitar gear, Wembley 2007, HAARP)
+- Green Day (Dookie lore, American Idiot 2004 rock opera, 21st Century Breakdown, Billie Joe Armstrong, Mike Dirnt, Tre Cool, Broadway musical, Bullet in a Bible)
+- My Chemical Romance (I Brought You My Bullets..., Three Cheers for Sweet Revenge, The Black Parade, Danger Days, Gerard Way, Mikey Way, Ray Toro, Frank Iero, Helena, The Black Parade tour)
+- Noughties Emo & 2000s Alt-Rock (Fall Out Boy, Paramore, Jimmy Eat World, Taking Back Sunday, The Used, Dashboard Confessional, Hawthorne Heights, Brand New, Alexisonfire, Funeral for a Friend, Warped Tour culture, Myspace music boom)
 
 Avoid repeating these existing questions or concepts: ${JSON.stringify(existingQuestions.slice(-10))}.
 

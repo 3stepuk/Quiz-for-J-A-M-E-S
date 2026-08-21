@@ -31,7 +31,7 @@ interface GenreSpotlightSetupProps {
 }
 
 export const GenreSpotlightSetup: React.FC<GenreSpotlightSetupProps> = ({ onStartGenreQuiz }) => {
-  const [selectedGenreId, setSelectedGenreId] = useState<string>('hiphop_classics');
+  const [selectedGenreId, setSelectedGenreId] = useState<string>('muse_mastery');
   const [selectedTier, setSelectedTier] = useState<GenreTier>('silver');
   const [playerName, setPlayerName] = useState<string>('Genre Connoisseur 🎧');
 
@@ -112,14 +112,14 @@ export const GenreSpotlightSetup: React.FC<GenreSpotlightSetupProps> = ({ onStar
           <div>
             <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-black text-[#FFE600] text-xs font-black uppercase tracking-wider mb-2 shadow-neo-sm">
               <Disc className="w-3.5 h-3.5 text-[#FFE600] animate-spin [animation-duration:6s]" />
-              Dedicated 90s Style Hubs
+              Dedicated Rock & Emo Hubs
             </div>
             <h1 className="text-3xl sm:text-4xl font-black text-black tracking-tight mb-2">
-              90s Genre Spotlight & Mastery
+              Rock & Emo Spotlight Mastery
             </h1>
             <p className="text-sm sm:text-base font-bold text-black/85 max-w-2xl">
-              Deep dive into specific soundscapes of the 1990s! Level up your mastery from Bronze Cassette to
-              Platinum Hall of Fame across Hip-Hop, Alternative, Britpop, Rave, and Pop.
+              Deep dive into specific soundscapes of the 2000s! Level up your mastery from Bronze Cassette to
+              Platinum Hall of Fame across Muse, Green Day, My Chemical Romance, Noughties Emo, and Pop-Punk.
             </p>
           </div>
 

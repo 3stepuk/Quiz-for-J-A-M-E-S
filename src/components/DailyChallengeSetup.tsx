@@ -34,9 +34,9 @@ export const DailyChallengeSetup: React.FC<DailyChallengeSetupProps> = ({
   onPracticeDailyChallenge,
 }) => {
   const [playerName, setPlayerName] = useState<string>(() => {
-    return localStorage.getItem('britpop_player_name') || 'Daily Challenger 🎸';
+    return localStorage.getItem('noughties_player_name') || 'Daily Rocker ⚡';
   });
-  const [selectedAvatar, setSelectedAvatar] = useState<string>('🕶️');
+  const [selectedAvatar, setSelectedAvatar] = useState<string>('🖤');
   const [status, setStatus] = useState<DailyChallengeStatus>(getDailyChallengeStatus());
   const [leaderboard, setLeaderboard] = useState<DailyChallengeEntry[]>([]);
   const [timeRemaining, setTimeRemaining] = useState<string>('');
@@ -68,14 +68,14 @@ export const DailyChallengeSetup: React.FC<DailyChallengeSetupProps> = ({
   const handleStart = (e: React.FormEvent) => {
     e.preventDefault();
     soundEffects.playStart();
-    const finalName = playerName.trim() || 'Daily Challenger 🎸';
-    localStorage.setItem('britpop_player_name', finalName);
+    const finalName = playerName.trim() || 'Daily Rocker ⚡';
+    localStorage.setItem('noughties_player_name', finalName);
     onStartDailyChallenge(finalName, selectedAvatar);
   };
 
   const handlePractice = () => {
     soundEffects.playClick();
-    const finalName = playerName.trim() || 'Daily Challenger 🎸';
+    const finalName = playerName.trim() || 'Daily Rocker ⚡';
     if (onPracticeDailyChallenge) {
       onPracticeDailyChallenge(finalName, selectedAvatar);
     } else {
@@ -97,12 +97,12 @@ export const DailyChallengeSetup: React.FC<DailyChallengeSetupProps> = ({
             </div>
 
             <h1 className="text-3xl sm:text-4xl font-black text-black tracking-tight mb-2">
-              Daily 90s Music Challenge
+              Daily Noughties Emo & Rock Challenge
             </h1>
 
             <p className="text-sm sm:text-base font-bold text-black/85 max-w-xl mb-3">
               One universal 5-question quest served fresh every single day! All players worldwide compete on the exact
-              same questions. Build your consecutive daily streak and battle for today's #1 global rank.
+              same Muse, Green Day, MCR, and Emo questions. Build your daily streak and claim today's #1 global rank.
             </p>
 
             <div className="flex items-center gap-2 text-xs font-black text-black bg-white/80 backdrop-blur-xs px-3 py-1.5 rounded-xl border border-black inline-flex">

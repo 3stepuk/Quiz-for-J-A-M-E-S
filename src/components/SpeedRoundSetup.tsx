@@ -41,10 +41,10 @@ export const SpeedRoundSetup: React.FC<SpeedRoundSetupProps> = ({ onStartSpeedRo
               High-Octane Blitz Mode
             </div>
             <h1 className="text-3xl sm:text-4xl font-black text-black tracking-tight mb-2">
-              90s Speed Round Blitz
+              Noughties Emo & Rock Speed Blitz
             </h1>
             <p className="text-sm sm:text-base font-bold text-black/85 max-w-xl">
-              Race against the clock! Answer as many 90s music trivia questions as possible before time runs out.
+              Race against the clock! Answer as many 2000s Emo, Muse, Green Day, and MCR questions as possible before time runs out.
               Every correct answer adds <span className="font-black underline decoration-black decoration-2">+3 seconds</span> to your timer!
             </p>
           </div>

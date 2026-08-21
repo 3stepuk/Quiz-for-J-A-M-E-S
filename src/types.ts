@@ -2,12 +2,11 @@ export type Difficulty = 'easy' | 'medium' | 'hard' | 'all';
 
 export type QuizCategory =
   | 'all'
-  | 'hiphop_classics'
-  | 'grunge_alternative'
-  | 'britpop_royalty'
-  | 'rave_dance_electronic'
-  | 'pop_and_culture'
-  | 'chart_battles'
+  | 'muse_mastery'
+  | 'greenday_chronicles'
+  | 'mcr_black_parade'
+  | 'noughties_emo_anthems'
+  | 'post_hardcore_pop_punk'
   | 'complete_the_lyric'
   | 'albums_and_lore'
   | 'b_sides_and_trivia';

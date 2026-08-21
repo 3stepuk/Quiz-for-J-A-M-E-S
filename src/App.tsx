@@ -45,7 +45,7 @@ export default function App() {
   const [isTimed, setIsTimed] = useState(false);
   const [soloFormat, setSoloFormat] = useState<SoloFormat>('quick');
   const [lives, setLives] = useState<number | undefined>(undefined);
-  const [categoryLabel, setCategoryLabel] = useState('All 90s');
+  const [categoryLabel, setCategoryLabel] = useState('All Rock & Emo');
   const [speedRoundDuration, setSpeedRoundDuration] = useState(60);
 
   // Solo Scoring State
@@ -123,7 +123,7 @@ export default function App() {
     setSoloHighestStreak(0);
     setIsTimed(timed);
     setSoloFormat(format);
-    setCategoryLabel(category === 'all' ? 'All 90s Trivia' : category.replace(/_/g, ' '));
+    setCategoryLabel(category === 'all' ? 'All Rock & Emo Trivia' : category.replace(/_/g, ' '));
     setPlayers([]);
     setAppState('playing');
   };
@@ -155,7 +155,7 @@ export default function App() {
     setSoloStreak(0);
     setSoloHighestStreak(0);
     setSpeedRoundDuration(durationSeconds);
-    setCategoryLabel('90s Speed Round Blitz');
+    setCategoryLabel('Rock & Emo Speed Blitz');
     setPlayers([]);
     setLives(undefined);
     setIsTimed(true);

@@ -1,6 +1,7 @@
 {
-  "name": "90s & Britpop Music Quiz",
-  "description": "An interactive 90s music and Britpop quiz featuring Daily 90s Challenge quests, solo high-score chasing, Speed Round blitz, genre spotlights, multiplayer couch battles, streak combos, and global leaderboards.",
+  "name": "Noughties Emo & Alt-Rock Quiz",
+  "description": "An epic 2000s Noughties Emo, Muse, Green Day, and My Chemical Romance music trivia quiz featuring Daily Quests, Solo Mastermind, Speed Blitz, Genre Spotlights, Couch Battles, streaks, and global leaderboards.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
+

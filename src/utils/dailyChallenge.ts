@@ -2,8 +2,8 @@ import { Question, DailyChallengeEntry, DailyChallengeStatus } from '../types';
 import { QUESTIONS_DATABASE } from '../data/questions';
 import { getRankTitle } from './scoring';
 
-const DAILY_STATUS_KEY = 'britpop_daily_challenge_status_v2';
-const DAILY_LEADERBOARD_PREFIX = 'britpop_daily_lead_';
+const DAILY_STATUS_KEY = 'noughties_emo_daily_status_v1';
+const DAILY_LEADERBOARD_PREFIX = 'noughties_emo_daily_lead_';
 
 /**
  * Get current date string formatted as YYYY-MM-DD
@@ -45,7 +45,7 @@ function mulberry32(seed: number) {
  * Deterministically pick 5 balanced questions for a given date
  */
 export function getDailyQuestions(dateStr: string = getTodayDateString()): Question[] {
-  const seed = hashString(`90s_daily_challenge_${dateStr}`);
+  const seed = hashString(`noughties_daily_challenge_${dateStr}`);
   const rng = mulberry32(seed);
 
   // Group questions by diverse categories to guarantee variety
@@ -131,18 +131,18 @@ export function getDailyChallengeStatus(): DailyChallengeStatus {
  * Simulated global rivals for each day's challenge to make the leaderboard vibrant
  */
 const GLOBAL_DAILY_RIVALS = [
-  { name: 'Liam_MCR', avatar: '🕶️', flag: '🇬🇧', baseScore: 1180, acc: 100 },
-  { name: 'SeattleSound92', avatar: '🎸', flag: '🇺🇸', baseScore: 1120, acc: 100 },
-  { name: 'Sheffield_Jarvis', avatar: '👓', flag: '🇬🇧', baseScore: 1050, acc: 100 },
-  { name: 'CamdenMixer_VIP', avatar: '🍺', flag: '🇬🇧', baseScore: 980, acc: 80 },
-  { name: 'BrooklynBoom_94', avatar: '🎤', flag: '🇺🇸', baseScore: 940, acc: 80 },
-  { name: 'TokyoBritpop', avatar: '🎧', flag: '🇯🇵', baseScore: 910, acc: 80 },
-  { name: 'ParisDaft_97', avatar: '⚡', flag: '🇫🇷', baseScore: 860, acc: 80 },
-  { name: 'BerlinRaver_95', avatar: '🔊', flag: '🇩🇪', baseScore: 820, acc: 60 },
-  { name: 'DublinGroove', avatar: '📻', flag: '🇮🇪', baseScore: 780, acc: 60 },
-  { name: 'SpicePower_96', avatar: '💖', flag: '🇬🇧', baseScore: 730, acc: 60 },
-  { name: 'MelbourneGrunge', avatar: '🧥', flag: '🇦🇺', baseScore: 690, acc: 60 },
-  { name: 'TorontoAltRock', avatar: '💿', flag: '🇨🇦', baseScore: 640, acc: 40 },
+  { name: 'Gerard_Killjoy', avatar: '🖤', flag: '🇺🇸', baseScore: 1180, acc: 100 },
+  { name: 'Bellamy_Kaoss', avatar: '🚀', flag: '🇬🇧', baseScore: 1140, acc: 100 },
+  { name: 'BillieJoe_Idiot', avatar: '💣', flag: '🇺🇸', baseScore: 1080, acc: 100 },
+  { name: 'Hayley_Riot', avatar: '👩‍🎤', flag: '🇺🇸', baseScore: 1020, acc: 100 },
+  { name: 'Pete_CorkTree', avatar: '🧢', flag: '🇺🇸', baseScore: 970, acc: 80 },
+  { name: 'WarpedTour_04', avatar: '⚡', flag: '🇨🇦', baseScore: 930, acc: 80 },
+  { name: 'Tokyo_EmoKid', avatar: '🎧', flag: '🇯🇵', baseScore: 890, acc: 80 },
+  { name: 'London_SpaceRock', avatar: '🎸', flag: '🇬🇧', baseScore: 840, acc: 80 },
+  { name: 'Myspace_Top8', avatar: '💔', flag: '🇩🇪', baseScore: 800, acc: 60 },
+  { name: 'Jimmy_TheMiddle', avatar: '🎵', flag: '🇦🇺', baseScore: 760, acc: 60 },
+  { name: 'Bridgend_Screamo', avatar: '🎙️', flag: '🇬🇧', baseScore: 710, acc: 60 },
+  { name: 'NewJersey_Punk', avatar: '🦇', flag: '🇺🇸', baseScore: 660, acc: 40 },
 ];
 
 /**

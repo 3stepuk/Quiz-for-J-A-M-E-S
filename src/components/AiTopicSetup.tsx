@@ -9,28 +9,28 @@ interface AiTopicSetupProps {
 
 const POPULAR_TOPIC_PRESETS = [
   {
-    title: 'Oasis vs Blur: The 1995 Battle',
-    prompt: 'The Battle of Britpop between Blur and Oasis in 1995, chart drama, Country House, Roll With It, NME quotes, and Damon vs Noel rivalry',
+    title: 'Muse: Origin of Symmetry to Black Holes',
+    prompt: 'Muse from Showbiz, Origin of Symmetry, Absolution to Black Holes & Revelations, Matt Bellamy guitar solos, falsetto vocals, and live Kaoss Pad tricks',
   },
   {
-    title: 'Pulp & Sheffield Indie Legends',
-    prompt: 'Pulp, Jarvis Cocker, Different Class, His \'n\' Hers, Common People, Sheffield music scene, and 90s art school culture',
+    title: 'Green Day: American Idiot & 2000s Era',
+    prompt: 'Green Day American Idiot rock opera, Jesus of Suburbia, Boulevard of Broken Dreams, 21st Century Breakdown, Billie Joe Armstrong, Mike Dirnt, and Tre Cool',
   },
   {
-    title: 'Knebworth & Glastonbury 90s Magic',
-    prompt: 'Legendary 90s UK festival performances, Oasis at Knebworth 1996, Pulp replacing The Stone Roses at Glastonbury 1995, Radiohead 1997',
+    title: 'My Chemical Romance: Three Cheers & Black Parade',
+    prompt: 'My Chemical Romance, Gerard Way, I Brought You My Bullets, Three Cheers for Sweet Revenge, The Black Parade, Helena, Welcome to the Black Parade, and Danger Days',
   },
   {
-    title: '90s Women Who Rocked',
-    prompt: 'Elastica, Garbage (Shirley Manson), Sleeper (Louise Wener), Catatonia, Echobelly, Hole, Alanis Morissette, No Doubt, and 90s female frontwomen',
+    title: 'Noughties Emo Anthems (2000-2009)',
+    prompt: '2000s Emo classics, Fall Out Boy, Paramore, Jimmy Eat World, The Used, Taking Back Sunday, Dashboard Confessional, Hawthorne Heights, and Brand New',
   },
   {
-    title: 'Obscure Britpop & Cult B-Sides',
-    prompt: 'Rare Britpop B-sides, Menswear, Gene, Longpigs, Marion, Space, The Bluetones, Shed Seven, and Creation Records secret gems',
+    title: 'Warped Tour & Post-Hardcore 2000s',
+    prompt: 'Vans Warped Tour 2000s era, Funeral for a Friend, Alexisonfire, Saosin, Underoath, Silverstein, Thursday, and Senses Fail',
   },
   {
-    title: '90s Big Beat, Rave & Haçienda',
-    prompt: 'The Prodigy, Fatboy Slim, Chemical Brothers, Underworld, Faithless, Massive Attack, and 90s UK rave/dance music culture',
+    title: '2000s Alt-Rock & Pop-Punk Rivals',
+    prompt: 'Blink-182, Sum 41, Good Charlotte, Yellowcard, The All-American Rejects, Simple Plan, and Bowling for Soup in the 2000s',
   },
 ];
 
@@ -44,7 +44,7 @@ export const AiTopicSetup: React.FC<AiTopicSetupProps> = ({ onStartAiQuiz }) => 
   const handleGenerate = async (topicToUse?: string) => {
     const topic = topicToUse || customTopic.trim();
     if (!topic) {
-      setErrorMsg('Please enter a custom 90s music topic or choose one of the preset packs below.');
+      setErrorMsg('Please enter a custom Rock/Emo music topic or choose one of the preset packs below.');
       return;
     }
 
@@ -93,10 +93,10 @@ export const AiTopicSetup: React.FC<AiTopicSetupProps> = ({ onStartAiQuiz }) => 
         </div>
 
         <h1 className="text-2xl sm:text-4xl font-black text-black tracking-tight mb-3">
-          Create a Custom <span className="underline decoration-[#10B981] decoration-wavy decoration-2">90s Topic Challenge</span>
+          Create a Custom <span className="underline decoration-[#10B981] decoration-wavy decoration-2">Rock & Emo Challenge</span>
         </h1>
         <p className="text-black/80 font-bold text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-          Does your wife have a niche obsession with a specific band, album, festival, or subgenre? Enter any custom topic and Gemini will write a dedicated, high-tier quiz instantly.
+          Obsessed with a specific 2000s band, album, b-side, or tour? Enter any custom Muse, Green Day, MCR, or Noughties Emo topic and Gemini will build a custom quiz instantly.
         </p>
       </div>
 
@@ -115,7 +115,7 @@ export const AiTopicSetup: React.FC<AiTopicSetupProps> = ({ onStartAiQuiz }) => 
         <div>
           <label className="block text-sm font-black text-black mb-2 flex items-center gap-2">
             <Music className="w-5 h-5 text-[#10B981]" />
-            Enter Any 90s Band, Album, or Music Topic
+            Enter Any 2000s Band, Album, or Rock/Emo Topic
           </label>
           <div className="flex flex-col sm:flex-row gap-2.5">
             <input
@@ -123,7 +123,7 @@ export const AiTopicSetup: React.FC<AiTopicSetupProps> = ({ onStartAiQuiz }) => 
               type="text"
               value={customTopic}
               onChange={(e) => setCustomTopic(e.target.value)}
-              placeholder="e.g. Suede's Dog Man Star album, 1994 Manchester scene, Lilith Fair, 90s One-Hit Wonders..."
+              placeholder="e.g. Muse's Absolution tour, MCR Three Cheers b-sides, Green Day at Milton Keynes, Jimmy Eat World..."
               className="flex-1 bg-[#F7F2E8] border-2 border-black rounded-xl px-4 py-3 text-sm font-black text-black placeholder-stone-400 focus:outline-none focus:bg-white"
               disabled={isLoading}
             />
