@@ -245,7 +245,7 @@ export const SoloSetup: React.FC<SoloSetupProps> = ({ onStartQuiz }) => {
             className="w-full py-4 px-6 rounded-2xl bg-[#FF4B4B] hover:bg-[#ff3333] text-white font-black text-lg sm:text-xl tracking-wide border-3 border-black shadow-neo-lg active:translate-x-1 active:translate-y-1 active:shadow-neo-sm transition-all flex items-center justify-center gap-3 cursor-pointer"
           >
             <Play className="w-6 h-6 fill-white" />
-            Start The 90s Quiz
+            Start The Rock & Emo Quiz
           </button>
         </div>
       </form>

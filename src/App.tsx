@@ -11,7 +11,7 @@ import {
   GenreInfo,
   GenreTier,
 } from './types';
-import { QUESTIONS_DATABASE } from './data/questions';
+import { QUESTIONS_DATABASE, shuffleQuestionsAndOptions, shuffleQuestionOptions } from './data/questions';
 import { Header } from './components/Header';
 import { SoloSetup } from './components/SoloSetup';
 import { DailyChallengeSetup } from './components/DailyChallengeSetup';
@@ -101,7 +101,7 @@ export default function App() {
       pool = [...QUESTIONS_DATABASE];
     }
 
-    let shuffled = shuffle(pool);
+    let shuffled = shuffleQuestionsAndOptions(pool);
     let count = 10;
 
     if (format === 'standard') count = 20;
@@ -146,8 +146,8 @@ export default function App() {
       pool = [...QUESTIONS_DATABASE];
     }
 
-    // Prepare large shuffled pool for rapid-fire play
-    const shuffled = shuffle(pool);
+    // Prepare large shuffled pool with shuffled options for rapid-fire play
+    const shuffled = shuffleQuestionsAndOptions(pool);
     setActiveQuestions(shuffled);
     setCurrentQuestionIndex(0);
     setUserAnswers([]);
@@ -214,12 +214,12 @@ export default function App() {
       pool = [...QUESTIONS_DATABASE];
     }
 
-    const shuffled = shuffle(pool);
+    const shuffled = shuffleQuestionsAndOptions(pool);
     let selected = shuffled.slice(0, Math.min(questionCount, shuffled.length));
 
     // If pool has fewer questions than count, repeat with shuffling
     while (selected.length < questionCount) {
-      selected = [...selected, ...shuffle(pool)].slice(0, questionCount);
+      selected = [...selected, ...shuffleQuestionsAndOptions(pool)].slice(0, questionCount);
     }
 
     setActiveQuestions(selected);
@@ -264,7 +264,7 @@ export default function App() {
     const totalNeeded = newPlayers.length * questionsPerPlayer;
     let selected: Question[] = [];
     while (selected.length < totalNeeded) {
-      const shuffled = shuffle(pool);
+      const shuffled = shuffleQuestionsAndOptions(pool);
       selected = [...selected, ...shuffled];
     }
     selected = selected.slice(0, totalNeeded);
@@ -276,13 +276,14 @@ export default function App() {
     setActivePlayerIndex(0);
     setIsTimed(false);
     setLives(undefined);
-    setCategoryLabel(category === 'all' ? 'All 90s Trivia' : category.replace(/_/g, ' '));
+    setCategoryLabel(category === 'all' ? 'All Rock & Emo Trivia' : category.replace(/_/g, ' '));
     setAppState('playing');
   };
 
   // 6. Start AI Generated Quiz
   const handleStartAiQuiz = (questions: Question[], topicTitle: string) => {
-    setActiveQuestions(questions);
+    const randomized = questions.map((q) => shuffleQuestionOptions(q));
+    setActiveQuestions(randomized);
     setCurrentQuestionIndex(0);
     setUserAnswers([]);
     setSoloScore(0);
@@ -295,7 +296,7 @@ export default function App() {
     setAppState('playing');
   };
 
-  // 7. Start Daily 90s Challenge
+  // 7. Start Daily Rock & Emo Challenge
   const handleStartDailyChallenge = (playerName: string, avatar: string) => {
     const todayStr = getTodayDateString();
     const dailyQs = getDailyQuestions(todayStr);
@@ -308,7 +309,7 @@ export default function App() {
     setSoloHighestStreak(0);
     setIsTimed(true); // Timed to enable speed bonuses!
     setSoloFormat('quick');
-    setCategoryLabel(`Daily 90s Quest • ${todayStr}`);
+    setCategoryLabel(`Daily Rock & Emo Quest • ${todayStr}`);
     setPlayers([]);
     setLives(undefined);
     setAppState('playing');

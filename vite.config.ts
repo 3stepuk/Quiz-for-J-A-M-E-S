@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/Quiz-for-J-A-M-E-S/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {

@@ -185,7 +185,7 @@ export const DailyChallengeSetup: React.FC<DailyChallengeSetupProps> = ({
                 </div>
 
                 <div className="text-[11px] font-black text-black pt-1 text-center">
-                  "{status.todayRankTitle || userEntry?.rankTitle || 'Daily 90s Contender'}"
+                  "{status.todayRankTitle || userEntry?.rankTitle || 'Daily Rock Contender'}"
                 </div>
               </div>
 

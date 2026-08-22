@@ -59,7 +59,10 @@ Topics should include rich details about:
 - My Chemical Romance (I Brought You My Bullets..., Three Cheers for Sweet Revenge, The Black Parade, Danger Days, Gerard Way, Mikey Way, Ray Toro, Frank Iero, Helena, The Black Parade tour)
 - Noughties Emo & 2000s Alt-Rock (Fall Out Boy, Paramore, Jimmy Eat World, Taking Back Sunday, The Used, Dashboard Confessional, Hawthorne Heights, Brand New, Alexisonfire, Funeral for a Friend, Warped Tour culture, Myspace music boom)
 
-Avoid repeating these existing questions or concepts: ${JSON.stringify(existingQuestions.slice(-10))}.
+CRITICAL RULES:
+1. NEVER include or leak the answer inside the question text.
+2. The correct answer MUST be evenly and randomly distributed among index 0, 1, 2, or 3 (DO NOT always make the first option the correct answer).
+3. Avoid repeating these existing questions or concepts: ${JSON.stringify(existingQuestions.slice(-10))}.
 
 Ensure all options are plausible, and provide a short, fun, fascinating "factoid" / explanation explaining the correct answer.`;
 
@@ -67,7 +70,7 @@ Ensure all options are plausible, and provide a short, fun, fascinating "factoid
         model: 'gemini-3.7-flash',
         contents: prompt,
         config: {
-          systemInstruction: 'You generate accurate, entertaining 90s music and Britpop trivia with 4 distinct multiple-choice options, exactly 1 correct answer index (0 to 3), an explanation factoid, and category tags.',
+          systemInstruction: 'You generate accurate, entertaining 2000s Rock, Muse, Green Day, My Chemical Romance, and Noughties Emo trivia with 4 distinct multiple-choice options, exactly 1 correct answer index (randomly 0, 1, 2, or 3), an explanation factoid, and category tags. Never leak the answer in the question prompt.',
           responseMimeType: 'application/json',
           responseSchema: {
             type: Type.ARRAY,
@@ -80,9 +83,9 @@ Ensure all options are plausible, and provide a short, fun, fascinating "factoid
                   items: { type: Type.STRING },
                   description: 'Array of 4 possible answer choices.',
                 },
-                correctIndex: { type: Type.INTEGER, description: 'The zero-based index (0, 1, 2, or 3) of the correct answer in the options array.' },
+                correctIndex: { type: Type.INTEGER, description: 'The zero-based index (0, 1, 2, or 3) of the correct answer in the options array. Vary this across questions!' },
                 explanation: { type: Type.STRING, description: 'A fun, informative 1-2 sentence trivia factoid explaining why this is correct.' },
-                category: { type: Type.STRING, description: 'Category like Britpop Royalty, 90s UK Charts, Lyrics Master, Grunge & Rock, Rave & Dance, or Cool Britannia.' },
+                category: { type: Type.STRING, description: 'Category like Muse Mastery, Green Day Opera, MCR Black Parade, Noughties Emo Anthems, Post-Hardcore & Pop-Punk, Complete The Lyric, Albums & Lore, or Deep Cuts.' },
                 difficulty: { type: Type.STRING, description: 'easy, medium, or hard' },
               },
               required: ['question', 'options', 'correctIndex', 'explanation', 'category', 'difficulty'],
@@ -94,11 +97,32 @@ Ensure all options are plausible, and provide a short, fun, fascinating "factoid
       const responseText = response.text || '[]';
       const parsedQuestions = JSON.parse(responseText);
 
-      // Add unique IDs
-      const questionsWithIds = parsedQuestions.map((q: any, idx: number) => ({
-        ...q,
-        id: `ai_${Date.now()}_${idx}_${Math.random().toString(36).substring(2, 6)}`,
-      }));
+      // Shuffle options and add unique IDs to guarantee answer position randomization
+      const questionsWithIds = parsedQuestions.map((q: any, idx: number) => {
+        const rawOptions = Array.isArray(q.options) ? q.options : ['A', 'B', 'C', 'D'];
+        const correctOpt = rawOptions[q.correctIndex] ?? rawOptions[0];
+        
+        // Shuffle options array
+        const indexedOptions = rawOptions.map((opt: string, i: number) => ({
+          text: opt,
+          isCorrect: i === q.correctIndex || opt === correctOpt,
+        }));
+        
+        for (let i = indexedOptions.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexedOptions[i], indexedOptions[j]] = [indexedOptions[j], indexedOptions[i]];
+        }
+        
+        const newOptions = indexedOptions.map((o: any) => o.text);
+        const newCorrectIndex = indexedOptions.findIndex((o: any) => o.isCorrect);
+
+        return {
+          ...q,
+          id: `ai_${Date.now()}_${idx}_${Math.random().toString(36).substring(2, 6)}`,
+          options: newOptions,
+          correctIndex: newCorrectIndex >= 0 ? newCorrectIndex : 0,
+        };
+      });
 
       return res.json({
         questions: questionsWithIds,

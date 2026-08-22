@@ -89,7 +89,7 @@ export const Header: React.FC<HeaderProps> = ({
               }`}
             >
               <Calendar className="w-3.5 h-3.5 text-[#FF4B4B]" />
-              <span>Daily 90s Quest</span>
+              <span>Daily Rock Quest</span>
               {!dailyStatus.todayCompleted ? (
                 <span className="w-2 h-2 rounded-full bg-[#FF4B4B] animate-ping" />
               ) : (
